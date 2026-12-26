@@ -1,0 +1,26 @@
+; Written to Godot 4.x StandardMaterial3D specs (100% Pure Math, CC0 1.0)
+; Clean path-based ExtResource references — drop textures/pbr_512/06_scifi_metal_grate/ into res://textures/pbr_512/06_scifi_metal_grate/
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://textures/pbr_512/06_scifi_metal_grate/albedo.png" id="1_alb"]
+[ext_resource type="Texture2D" path="res://textures/pbr_512/06_scifi_metal_grate/normal.png" id="2_nrm"]
+[ext_resource type="Texture2D" path="res://textures/pbr_512/06_scifi_metal_grate/roughness.png" id="3_rgh"]
+[ext_resource type="Texture2D" path="res://textures/pbr_512/06_scifi_metal_grate/ao.png" id="4_ao"]
+[ext_resource type="Texture2D" path="res://textures/pbr_512/06_scifi_metal_grate/height.png" id="5_hgt"]
+
+[resource]
+resource_name = "06_scifi_metal_grate"
+albedo_texture = ExtResource("1_alb")
+metallic = 0.65
+roughness = 1.0
+roughness_texture = ExtResource("3_rgh")
+normal_enabled = true
+normal_scale = 1.0
+normal_texture = ExtResource("2_nrm")
+ao_enabled = true
+ao_light_affect = 0.7
+ao_texture = ExtResource("4_ao")
+heightmap_enabled = true
+heightmap_scale = 3.0
+heightmap_texture = ExtResource("5_hgt")
+texture_filter = 5

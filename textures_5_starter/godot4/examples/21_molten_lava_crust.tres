@@ -1,0 +1,25 @@
+; Written to Godot 4.x StandardMaterial3D specs (100% Pure Math, CC0 1.0)
+; Clean path-based ExtResource references — drop textures/pbr_512/21_molten_lava_crust/ into res://textures/pbr_512/21_molten_lava_crust/
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://textures/pbr_512/21_molten_lava_crust/albedo.png" id="1_alb"]
+[ext_resource type="Texture2D" path="res://textures/pbr_512/21_molten_lava_crust/normal.png" id="2_nrm"]
+[ext_resource type="Texture2D" path="res://textures/pbr_512/21_molten_lava_crust/roughness.png" id="3_rgh"]
+[ext_resource type="Texture2D" path="res://textures/pbr_512/21_molten_lava_crust/ao.png" id="4_ao"]
+[ext_resource type="Texture2D" path="res://textures/pbr_512/21_molten_lava_crust/height.png" id="5_hgt"]
+
+[resource]
+resource_name = "21_molten_lava_crust"
+albedo_texture = ExtResource("1_alb")
+roughness = 1.0
+roughness_texture = ExtResource("3_rgh")
+normal_enabled = true
+normal_scale = 1.2
+normal_texture = ExtResource("2_nrm")
+ao_enabled = true
+ao_light_affect = 0.65
+ao_texture = ExtResource("4_ao")
+heightmap_enabled = true
+heightmap_scale = 2.8
+heightmap_texture = ExtResource("5_hgt")
+texture_filter = 5

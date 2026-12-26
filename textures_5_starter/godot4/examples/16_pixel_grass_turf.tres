@@ -1,0 +1,25 @@
+; Written to Godot 4.x StandardMaterial3D specs (100% Pure Math, CC0 1.0)
+; Clean path-based ExtResource references — PSX 128px retro preset using Nearest-Neighbor filter (texture_filter = 0)
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://textures/psx_128/16_pixel_grass_turf/albedo.png" id="1_alb"]
+[ext_resource type="Texture2D" path="res://textures/psx_128/16_pixel_grass_turf/normal.png" id="2_nrm"]
+[ext_resource type="Texture2D" path="res://textures/psx_128/16_pixel_grass_turf/roughness.png" id="3_rgh"]
+[ext_resource type="Texture2D" path="res://textures/psx_128/16_pixel_grass_turf/ao.png" id="4_ao"]
+[ext_resource type="Texture2D" path="res://textures/psx_128/16_pixel_grass_turf/height.png" id="5_hgt"]
+
+[resource]
+resource_name = "16_pixel_grass_turf_psx"
+albedo_texture = ExtResource("1_alb")
+roughness = 1.0
+roughness_texture = ExtResource("3_rgh")
+normal_enabled = true
+normal_scale = 1.1
+normal_texture = ExtResource("2_nrm")
+ao_enabled = true
+ao_light_affect = 0.6
+ao_texture = ExtResource("4_ao")
+heightmap_enabled = true
+heightmap_scale = 1.5
+heightmap_texture = ExtResource("5_hgt")
+texture_filter = 0
