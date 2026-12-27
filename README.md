@@ -4,7 +4,7 @@
 [![Craft: 100% Pure Code / Math / DSP](https://img.shields.io/badge/Zero_AI_Art%2FAudio-100%25_Math_%26_DSP-orange.svg)](#craft--verification)
 [![Engines: Godot 4 + Unity 2D/URP](https://img.shields.io/badge/Engines-Godot_4_%7C_Unity_URP-blue.svg)](#included-engine-scripts)
 
-> **Weekend Launch Offer (Auto-Applied via Links Below):** Code `LAUNCH` automatically discounts individual Pro packs (`$2.49–$3.99`) and cuts the **Complete 6-Pack Mega Bundle from `$14.99` to `$9.99`** at checkout.
+> **Launch Offer (Auto-Applied via Links Below):** Code `LAUNCH` automatically discounts individual Pro packs (`$2.49–$3.99`) and cuts the **Complete 6-Pack Mega Bundle from `$14.99` to `$9.99`** at checkout.
 
 A clean, game-jam-ready **CC0 1.0 Public Domain** starter kit combining **4 matched retro asset pillars** — **30 pure-DSP SFX**, **4 hard-edge binary-alpha pixel VFX sheets**, **3 zero-click seamless 8-bit music loops**, and **5 mathematically seamless 4D-toroidal PSX/PBR materials** — plus drop-in **Godot 4** and **Unity** importer & audio-pool scripts.
 
